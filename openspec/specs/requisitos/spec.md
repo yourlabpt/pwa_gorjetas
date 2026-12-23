@@ -1,13 +1,13 @@
-# Requisitos Specification
-<!-- yourlab: capability=requisitos -->
+# Backend Specification
+<!-- yourlab: capability=requisitos; module=requisitos -->
 
 ## Purpose
 
-O que esta parte da aplicação faz, numa frase.
+Por definir.
 
 ## Requirements
 
 ### Requirement: Primeiro requisito
-<!-- yourlab: type=undefined -->
+<!-- yourlab: id=UQ-001; type=undefined; priority=high; module=Backend -->
 
 O sistema SHALL ….
