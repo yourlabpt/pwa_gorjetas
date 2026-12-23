@@ -56,6 +56,66 @@ As somas SHALL ser feitas em decimal.
 - **THEN** o balanço é 121 348,79 €, igual ao da folha
 
 #### Scenario: Julho da folha
+<!-- yourlab: id=TC-003; requirementId=FR-19 -->
+- **WHEN** faturação 219 743,19 €, gorjetas 23 462,04 €, faturas 36 676,47 € e fornecedores em dinheiro 22 891,04 €
+- **THEN** faturação c/ IVA s/ gorjetas = 196 281,15 €, food cost = 59 567,51 € (30,35%), máximo = 54 958,72 € e diferença = 4 608,79 €
+
+#### Scenario: Crescimento sobre o ano anterior
+<!-- yourlab: id=TC-010; requirementId=FR-19 -->
+- **WHEN** julho 2026 = 219 743,19 € e julho 2025 = 164 716,03 €
+- **THEN** o crescimento é 33,41% (não 25,04% como na folha)
+
+#### Scenario: Balanço sem pessoal
+<!-- yourlab: id=TC-011; requirementId=FR-19 -->
+- **WHEN** a folha e a segurança social estão a zero, outras = 1 148,53 €, extras = 857,32 €, chamadores = 4 359,00 € e água/gás/luz = 9 000,00 €
+- **THEN** o balanço é 121 348,79 €, igual ao da folha
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-003; requirementId=FR-19 -->
+- **WHEN** faturação 219 743,19 €, gorjetas 23 462,04 €, faturas 36 676,47 € e fornecedores em dinheiro 22 891,04 €
+- **THEN** faturação c/ IVA s/ gorjetas = 196 281,15 €, food cost = 59 567,51 € (30,35%), máximo = 54 958,72 € e diferença = 4 608,79 €
+
+#### Scenario: Crescimento sobre o ano anterior
+<!-- yourlab: id=TC-010; requirementId=FR-19 -->
+- **WHEN** julho 2026 = 219 743,19 € e julho 2025 = 164 716,03 €
+- **THEN** o crescimento é 33,41% (não 25,04% como na folha)
+
+#### Scenario: Balanço sem pessoal
+<!-- yourlab: id=TC-011; requirementId=FR-19 -->
+- **WHEN** a folha e a segurança social estão a zero, outras = 1 148,53 €, extras = 857,32 €, chamadores = 4 359,00 € e água/gás/luz = 9 000,00 €
+- **THEN** o balanço é 121 348,79 €, igual ao da folha
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-213; requirementId=FR-19 -->
+- **WHEN** faturação 219 743,19 €, gorjetas 23 462,04 €, faturas 36 676,47 € e fornecedores em dinheiro 22 891,04 €
+- **THEN** faturação c/ IVA s/ gorjetas = 196 281,15 €, food cost = 59 567,51 € (30,35%), máximo = 54 958,72 € e diferença = 4 608,79 €
+
+#### Scenario: Crescimento sobre o ano anterior
+<!-- yourlab: id=TC-214; requirementId=FR-19 -->
+- **WHEN** julho 2026 = 219 743,19 € e julho 2025 = 164 716,03 €
+- **THEN** o crescimento é 33,41% (não 25,04% como na folha)
+
+#### Scenario: Balanço sem pessoal
+<!-- yourlab: id=TC-215; requirementId=FR-19 -->
+- **WHEN** a folha e a segurança social estão a zero, outras = 1 148,53 €, extras = 857,32 €, chamadores = 4 359,00 € e água/gás/luz = 9 000,00 €
+- **THEN** o balanço é 121 348,79 €, igual ao da folha
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-213; requirementId=FR-19 -->
+- **WHEN** faturação 219 743,19 €, gorjetas 23 462,04 €, faturas 36 676,47 € e fornecedores em dinheiro 22 891,04 €
+- **THEN** faturação c/ IVA s/ gorjetas = 196 281,15 €, food cost = 59 567,51 € (30,35%), máximo = 54 958,72 € e diferença = 4 608,79 €
+
+#### Scenario: Crescimento sobre o ano anterior
+<!-- yourlab: id=TC-214; requirementId=FR-19 -->
+- **WHEN** julho 2026 = 219 743,19 € e julho 2025 = 164 716,03 €
+- **THEN** o crescimento é 33,41% (não 25,04% como na folha)
+
+#### Scenario: Balanço sem pessoal
+<!-- yourlab: id=TC-215; requirementId=FR-19 -->
+- **WHEN** a folha e a segurança social estão a zero, outras = 1 148,53 €, extras = 857,32 €, chamadores = 4 359,00 € e água/gás/luz = 9 000,00 €
+- **THEN** o balanço é 121 348,79 €, igual ao da folha
+
+#### Scenario: Julho da folha
 <!-- yourlab: id=TC-213; requirementId=FR-19 -->
 - **WHEN** faturação 219 743,19 €, gorjetas 23 462,04 €, faturas 36 676,47 € e fornecedores em dinheiro 22 891,04 €
 - **THEN** faturação c/ IVA s/ gorjetas = 196 281,15 €, food cost = 59 567,51 € (30,35%), máximo = 54 958,72 € e diferença = 4 608,79 €
