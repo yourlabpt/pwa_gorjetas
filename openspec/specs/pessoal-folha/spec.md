@@ -23,6 +23,16 @@ As férias e as notas SHALL ser escritas à mão e mantidas ao gerar de novo.
 - **THEN** tem 17 dias ativos e o salário de julho é 504,52 €
 
 #### Scenario: Entrada a meio do mês
+<!-- yourlab: id=TC-012; requirementId=FR-13 -->
+- **WHEN** um funcionário com salário de 920,00 € entra a 15 de julho
+- **THEN** tem 17 dias ativos e o salário de julho é 504,52 €
+
+#### Scenario: Entrada a meio do mês
+<!-- yourlab: id=TC-218; requirementId=FR-13 -->
+- **WHEN** um funcionário com salário de 920,00 € entra a 15 de julho
+- **THEN** tem 17 dias ativos e o salário de julho é 504,52 €
+
+#### Scenario: Entrada a meio do mês
 <!-- yourlab: id=TC-218; requirementId=FR-13 -->
 - **WHEN** um funcionário com salário de 920,00 € entra a 15 de julho
 - **THEN** tem 17 dias ativos e o salário de julho é 504,52 €
