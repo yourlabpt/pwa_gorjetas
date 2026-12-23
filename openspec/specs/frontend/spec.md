@@ -28,77 +28,322 @@ Os dias sem gorjetas guardadas SHALL aparecer destacados, com ligação para os 
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
@@ -138,77 +383,322 @@ Os dias sem gorjetas guardadas SHALL aparecer destacados, com ligação para os 
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
@@ -248,77 +738,322 @@ Os dias sem gorjetas guardadas SHALL aparecer destacados, com ligação para os 
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
@@ -358,77 +1093,322 @@ Os dias sem gorjetas guardadas SHALL aparecer destacados, com ligação para os 
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-001; requirementId=FR-26 -->
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+- **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
+- **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
+
+#### Scenario: Dia 12 de julho por guardar
+<!-- yourlab: id=TC-021; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
@@ -465,162 +1445,652 @@ Para quem tem acesso a mais de uma casa, o comparativo SHALL mostrar:
 Cada categoria SHALL ter sempre a mesma cor. Cada gráfico SHALL ter os valores numa tabela ou legenda com números. O utilizador SHALL poder escolher as casas e o período (mês, trimestre, ano até hoje, datas à escolha).
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-216; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-217; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
@@ -657,162 +2127,652 @@ Para quem tem acesso a mais de uma casa, o comparativo SHALL mostrar:
 Cada categoria SHALL ter sempre a mesma cor. Cada gráfico SHALL ter os valores numa tabela ou legenda com números. O utilizador SHALL poder escolher as casas e o período (mês, trimestre, ano até hoje, datas à escolha).
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-216; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-217; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
@@ -849,162 +2809,652 @@ Para quem tem acesso a mais de uma casa, o comparativo SHALL mostrar:
 Cada categoria SHALL ter sempre a mesma cor. Cada gráfico SHALL ter os valores numa tabela ou legenda com números. O utilizador SHALL poder escolher as casas e o período (mês, trimestre, ano até hoje, datas à escolha).
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-216; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-217; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
@@ -1041,162 +3491,652 @@ Para quem tem acesso a mais de uma casa, o comparativo SHALL mostrar:
 Cada categoria SHALL ter sempre a mesma cor. Cada gráfico SHALL ter os valores numa tabela ou legenda com números. O utilizador SHALL poder escolher as casas e o período (mês, trimestre, ano até hoje, datas à escolha).
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
 #### Scenario: As partes somam a faturação
-<!-- yourlab: id=TC-009; requirementId=FR-28 -->
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
 - **WHEN** o gráfico circular mostra uma casa ou o grupo
 - **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
 
 #### Scenario: Gerente com uma casa
-<!-- yourlab: id=TC-014; requirementId=FR-28 -->
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-085; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-086; requirementId=FR-28 -->
+- **WHEN** um gerente só tem acesso à Ferrary
+- **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
+
+#### Scenario: As partes somam a faturação
+<!-- yourlab: id=TC-216; requirementId=FR-28 -->
+- **WHEN** o gráfico circular mostra uma casa ou o grupo
+- **THEN** a soma das seis partes é igual à faturação c/ IVA s/ gorjetas desse período
+
+#### Scenario: Gerente com uma casa
+<!-- yourlab: id=TC-217; requirementId=FR-28 -->
 - **WHEN** um gerente só tem acesso à Ferrary
 - **THEN** não vê o comparativo, e no Painel vê o gráfico circular da Ferrary sem a média do grupo
 
