@@ -28,6 +28,26 @@ Uma despesa FORNECEDOR SHALL ter fornecedor (a partir da fase 05). Uma despesa O
 - **THEN** o sistema recusa e pede o funcionário
 
 #### Scenario: Extra sem funcionário
+<!-- yourlab: id=TC-002; requirementId=FR-06 -->
+- **WHEN** o gerente grava um extra de 600,00 € sem escolher funcionário
+- **THEN** o sistema recusa e pede o funcionário
+
+#### Scenario: Extra sem funcionário
+<!-- yourlab: id=TC-002; requirementId=FR-06 -->
+- **WHEN** o gerente grava um extra de 600,00 € sem escolher funcionário
+- **THEN** o sistema recusa e pede o funcionário
+
+#### Scenario: Extra sem funcionário
+<!-- yourlab: id=TC-014; requirementId=FR-06 -->
+- **WHEN** o gerente grava um extra de 600,00 € sem escolher funcionário
+- **THEN** o sistema recusa e pede o funcionário
+
+#### Scenario: Extra sem funcionário
+<!-- yourlab: id=TC-014; requirementId=FR-06 -->
+- **WHEN** o gerente grava um extra de 600,00 € sem escolher funcionário
+- **THEN** o sistema recusa e pede o funcionário
+
+#### Scenario: Extra sem funcionário
 <!-- yourlab: id=TC-014; requirementId=FR-06 -->
 - **WHEN** o gerente grava um extra de 600,00 € sem escolher funcionário
 - **THEN** o sistema recusa e pede o funcionário
@@ -54,6 +74,26 @@ Os totais por categoria do mês SHALL ser a soma das linhas ativas.
 
 #### Scenario: Julho da folha
 <!-- yourlab: id=TC-003; requirementId=TC-01 -->
+- **WHEN** as despesas de julho são as da especificação da folha
+- **THEN** fornecedores = 22 891,04 €, extras = 857,32 €, outros = 1 148,53 € e total = 24 896,89 €
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-003; requirementId=TC-01 -->
+- **WHEN** as despesas de julho são as da especificação da folha
+- **THEN** fornecedores = 22 891,04 €, extras = 857,32 €, outros = 1 148,53 € e total = 24 896,89 €
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-003; requirementId=TC-01 -->
+- **WHEN** as despesas de julho são as da especificação da folha
+- **THEN** fornecedores = 22 891,04 €, extras = 857,32 €, outros = 1 148,53 € e total = 24 896,89 €
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-015; requirementId=TC-01 -->
+- **WHEN** as despesas de julho são as da especificação da folha
+- **THEN** fornecedores = 22 891,04 €, extras = 857,32 €, outros = 1 148,53 € e total = 24 896,89 €
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-015; requirementId=TC-01 -->
 - **WHEN** as despesas de julho são as da especificação da folha
 - **THEN** fornecedores = 22 891,04 €, extras = 857,32 €, outros = 1 148,53 € e total = 24 896,89 €
 
