@@ -33,321 +33,321 @@ Os dias sem gorjetas guardadas SHALL aparecer destacados, com ligação para os 
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
 
 #### Scenario: Dia 12 de julho por guardar
-<!-- yourlab: id=TC-021; requirementId=FR-26 -->
+<!-- yourlab: id=TC-001; requirementId=FR-26 -->
 - **WHEN** o período é 1–15 jul e a distribuição de 12 jul não foi guardada
 - **THEN** a coluna 12 aparece a vermelho, o aviso lista "dom, 12 jul" e guardar pede o motivo
