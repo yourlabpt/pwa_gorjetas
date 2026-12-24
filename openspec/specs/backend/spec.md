@@ -58,6 +58,46 @@ Uma despesa FORNECEDOR SHALL ter fornecedor (a partir da fase 05). Uma despesa O
 - **THEN** o sistema recusa e pede o funcionário
 
 #### Scenario: Extra sem funcionário
+<!-- yourlab: id=TC-002; requirementId=FR-06 -->
+- **WHEN** o gerente grava um extra de 600,00 € sem escolher funcionário
+- **THEN** o sistema recusa e pede o funcionário
+
+#### Scenario: Extra sem funcionário
+<!-- yourlab: id=TC-002; requirementId=FR-06 -->
+- **WHEN** o gerente grava um extra de 600,00 € sem escolher funcionário
+- **THEN** o sistema recusa e pede o funcionário
+
+#### Scenario: Extra sem funcionário
+<!-- yourlab: id=TC-002; requirementId=FR-06 -->
+- **WHEN** o gerente grava um extra de 600,00 € sem escolher funcionário
+- **THEN** o sistema recusa e pede o funcionário
+
+#### Scenario: Extra sem funcionário
+<!-- yourlab: id=TC-002; requirementId=FR-06 -->
+- **WHEN** o gerente grava um extra de 600,00 € sem escolher funcionário
+- **THEN** o sistema recusa e pede o funcionário
+
+#### Scenario: Extra sem funcionário
+<!-- yourlab: id=TC-014; requirementId=FR-06 -->
+- **WHEN** o gerente grava um extra de 600,00 € sem escolher funcionário
+- **THEN** o sistema recusa e pede o funcionário
+
+#### Scenario: Extra sem funcionário
+<!-- yourlab: id=TC-014; requirementId=FR-06 -->
+- **WHEN** o gerente grava um extra de 600,00 € sem escolher funcionário
+- **THEN** o sistema recusa e pede o funcionário
+
+#### Scenario: Extra sem funcionário
+<!-- yourlab: id=TC-014; requirementId=FR-06 -->
+- **WHEN** o gerente grava um extra de 600,00 € sem escolher funcionário
+- **THEN** o sistema recusa e pede o funcionário
+
+#### Scenario: Extra sem funcionário
+<!-- yourlab: id=TC-014; requirementId=FR-06 -->
+- **WHEN** o gerente grava um extra de 600,00 € sem escolher funcionário
+- **THEN** o sistema recusa e pede o funcionário
+
+#### Scenario: Extra sem funcionário
 <!-- yourlab: id=TC-014; requirementId=FR-06 -->
 - **WHEN** o gerente grava um extra de 600,00 € sem escolher funcionário
 - **THEN** o sistema recusa e pede o funcionário
@@ -104,6 +144,46 @@ Os totais por categoria do mês SHALL ser a soma das linhas ativas.
 
 #### Scenario: Julho da folha
 <!-- yourlab: id=TC-003; requirementId=TC-01 -->
+- **WHEN** as despesas de julho são as da especificação da folha
+- **THEN** fornecedores = 22 891,04 €, extras = 857,32 €, outros = 1 148,53 € e total = 24 896,89 €
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-003; requirementId=TC-01 -->
+- **WHEN** as despesas de julho são as da especificação da folha
+- **THEN** fornecedores = 22 891,04 €, extras = 857,32 €, outros = 1 148,53 € e total = 24 896,89 €
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-003; requirementId=TC-01 -->
+- **WHEN** as despesas de julho são as da especificação da folha
+- **THEN** fornecedores = 22 891,04 €, extras = 857,32 €, outros = 1 148,53 € e total = 24 896,89 €
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-003; requirementId=TC-01 -->
+- **WHEN** as despesas de julho são as da especificação da folha
+- **THEN** fornecedores = 22 891,04 €, extras = 857,32 €, outros = 1 148,53 € e total = 24 896,89 €
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-003; requirementId=TC-01 -->
+- **WHEN** as despesas de julho são as da especificação da folha
+- **THEN** fornecedores = 22 891,04 €, extras = 857,32 €, outros = 1 148,53 € e total = 24 896,89 €
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-015; requirementId=TC-01 -->
+- **WHEN** as despesas de julho são as da especificação da folha
+- **THEN** fornecedores = 22 891,04 €, extras = 857,32 €, outros = 1 148,53 € e total = 24 896,89 €
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-015; requirementId=TC-01 -->
+- **WHEN** as despesas de julho são as da especificação da folha
+- **THEN** fornecedores = 22 891,04 €, extras = 857,32 €, outros = 1 148,53 € e total = 24 896,89 €
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-015; requirementId=TC-01 -->
+- **WHEN** as despesas de julho são as da especificação da folha
+- **THEN** fornecedores = 22 891,04 €, extras = 857,32 €, outros = 1 148,53 € e total = 24 896,89 €
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-015; requirementId=TC-01 -->
 - **WHEN** as despesas de julho são as da especificação da folha
 - **THEN** fornecedores = 22 891,04 €, extras = 857,32 €, outros = 1 148,53 € e total = 24 896,89 €
 
@@ -183,6 +263,86 @@ Numa casa com a regra nova ativa, o sistema SHALL calcular o cash do dia como fa
 - **THEN** o cash guardado é 970,34 €
 
 #### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-004; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-005; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-004; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-005; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-004; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-005; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-004; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-005; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-016; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-017; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-016; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-017; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-016; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-017; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-016; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-017; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
 <!-- yourlab: id=TC-016; requirementId=FR-01 -->
 - **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
 - **THEN** o cash guardado é 949,91 €
@@ -244,6 +404,46 @@ Um fecho com `regra_calculo` nulo SHALL manter o valor guardado e SHALL NOT ser 
 
 #### Scenario: Reabrir um dia de março
 <!-- yourlab: id=TC-006; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-006; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-006; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-006; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-006; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-018; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-018; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-018; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-018; requirementId=FR-02 -->
 - **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
 - **THEN** o cash de 10 de março fica igual ao que estava guardado
 
@@ -329,6 +529,86 @@ Cada fatura SHALL ter casa, fornecedor, número, data, tipo (FATURA ou NOTA_CRED
 
 #### Scenario: Total de julho da folha
 <!-- yourlab: id=TC-008; requirementId=FR-10 -->
+- **WHEN** estão registadas as 79 faturas e notas de crédito de julho
+- **THEN** o total do mês é 36 676,47 €
+
+#### Scenario: Aviludo em julho
+<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+- **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
+- **THEN** o total da Aviludo no mês é 2 057,20 €
+
+#### Scenario: Total de julho da folha
+<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+- **WHEN** estão registadas as 79 faturas e notas de crédito de julho
+- **THEN** o total do mês é 36 676,47 €
+
+#### Scenario: Aviludo em julho
+<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+- **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
+- **THEN** o total da Aviludo no mês é 2 057,20 €
+
+#### Scenario: Total de julho da folha
+<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+- **WHEN** estão registadas as 79 faturas e notas de crédito de julho
+- **THEN** o total do mês é 36 676,47 €
+
+#### Scenario: Aviludo em julho
+<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+- **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
+- **THEN** o total da Aviludo no mês é 2 057,20 €
+
+#### Scenario: Total de julho da folha
+<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+- **WHEN** estão registadas as 79 faturas e notas de crédito de julho
+- **THEN** o total do mês é 36 676,47 €
+
+#### Scenario: Aviludo em julho
+<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+- **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
+- **THEN** o total da Aviludo no mês é 2 057,20 €
+
+#### Scenario: Total de julho da folha
+<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+- **WHEN** estão registadas as 79 faturas e notas de crédito de julho
+- **THEN** o total do mês é 36 676,47 €
+
+#### Scenario: Aviludo em julho
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
+- **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
+- **THEN** o total da Aviludo no mês é 2 057,20 €
+
+#### Scenario: Total de julho da folha
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
+- **WHEN** estão registadas as 79 faturas e notas de crédito de julho
+- **THEN** o total do mês é 36 676,47 €
+
+#### Scenario: Aviludo em julho
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
+- **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
+- **THEN** o total da Aviludo no mês é 2 057,20 €
+
+#### Scenario: Total de julho da folha
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
+- **WHEN** estão registadas as 79 faturas e notas de crédito de julho
+- **THEN** o total do mês é 36 676,47 €
+
+#### Scenario: Aviludo em julho
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
+- **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
+- **THEN** o total da Aviludo no mês é 2 057,20 €
+
+#### Scenario: Total de julho da folha
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
+- **WHEN** estão registadas as 79 faturas e notas de crédito de julho
+- **THEN** o total do mês é 36 676,47 €
+
+#### Scenario: Aviludo em julho
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
+- **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
+- **THEN** o total da Aviludo no mês é 2 057,20 €
+
+#### Scenario: Total de julho da folha
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
@@ -461,6 +741,126 @@ As somas SHALL ser feitas em decimal.
 - **THEN** o balanço é 121 348,79 €, igual ao da folha
 
 #### Scenario: Julho da folha
+<!-- yourlab: id=TC-003; requirementId=FR-19 -->
+- **WHEN** faturação 219 743,19 €, gorjetas 23 462,04 €, faturas 36 676,47 € e fornecedores em dinheiro 22 891,04 €
+- **THEN** faturação c/ IVA s/ gorjetas = 196 281,15 €, food cost = 59 567,51 € (30,35%), máximo = 54 958,72 € e diferença = 4 608,79 €
+
+#### Scenario: Crescimento sobre o ano anterior
+<!-- yourlab: id=TC-010; requirementId=FR-19 -->
+- **WHEN** julho 2026 = 219 743,19 € e julho 2025 = 164 716,03 €
+- **THEN** o crescimento é 33,41% (não 25,04% como na folha)
+
+#### Scenario: Balanço sem pessoal
+<!-- yourlab: id=TC-011; requirementId=FR-19 -->
+- **WHEN** a folha e a segurança social estão a zero, outras = 1 148,53 €, extras = 857,32 €, chamadores = 4 359,00 € e água/gás/luz = 9 000,00 €
+- **THEN** o balanço é 121 348,79 €, igual ao da folha
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-003; requirementId=FR-19 -->
+- **WHEN** faturação 219 743,19 €, gorjetas 23 462,04 €, faturas 36 676,47 € e fornecedores em dinheiro 22 891,04 €
+- **THEN** faturação c/ IVA s/ gorjetas = 196 281,15 €, food cost = 59 567,51 € (30,35%), máximo = 54 958,72 € e diferença = 4 608,79 €
+
+#### Scenario: Crescimento sobre o ano anterior
+<!-- yourlab: id=TC-010; requirementId=FR-19 -->
+- **WHEN** julho 2026 = 219 743,19 € e julho 2025 = 164 716,03 €
+- **THEN** o crescimento é 33,41% (não 25,04% como na folha)
+
+#### Scenario: Balanço sem pessoal
+<!-- yourlab: id=TC-011; requirementId=FR-19 -->
+- **WHEN** a folha e a segurança social estão a zero, outras = 1 148,53 €, extras = 857,32 €, chamadores = 4 359,00 € e água/gás/luz = 9 000,00 €
+- **THEN** o balanço é 121 348,79 €, igual ao da folha
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-003; requirementId=FR-19 -->
+- **WHEN** faturação 219 743,19 €, gorjetas 23 462,04 €, faturas 36 676,47 € e fornecedores em dinheiro 22 891,04 €
+- **THEN** faturação c/ IVA s/ gorjetas = 196 281,15 €, food cost = 59 567,51 € (30,35%), máximo = 54 958,72 € e diferença = 4 608,79 €
+
+#### Scenario: Crescimento sobre o ano anterior
+<!-- yourlab: id=TC-010; requirementId=FR-19 -->
+- **WHEN** julho 2026 = 219 743,19 € e julho 2025 = 164 716,03 €
+- **THEN** o crescimento é 33,41% (não 25,04% como na folha)
+
+#### Scenario: Balanço sem pessoal
+<!-- yourlab: id=TC-011; requirementId=FR-19 -->
+- **WHEN** a folha e a segurança social estão a zero, outras = 1 148,53 €, extras = 857,32 €, chamadores = 4 359,00 € e água/gás/luz = 9 000,00 €
+- **THEN** o balanço é 121 348,79 €, igual ao da folha
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-003; requirementId=FR-19 -->
+- **WHEN** faturação 219 743,19 €, gorjetas 23 462,04 €, faturas 36 676,47 € e fornecedores em dinheiro 22 891,04 €
+- **THEN** faturação c/ IVA s/ gorjetas = 196 281,15 €, food cost = 59 567,51 € (30,35%), máximo = 54 958,72 € e diferença = 4 608,79 €
+
+#### Scenario: Crescimento sobre o ano anterior
+<!-- yourlab: id=TC-010; requirementId=FR-19 -->
+- **WHEN** julho 2026 = 219 743,19 € e julho 2025 = 164 716,03 €
+- **THEN** o crescimento é 33,41% (não 25,04% como na folha)
+
+#### Scenario: Balanço sem pessoal
+<!-- yourlab: id=TC-011; requirementId=FR-19 -->
+- **WHEN** a folha e a segurança social estão a zero, outras = 1 148,53 €, extras = 857,32 €, chamadores = 4 359,00 € e água/gás/luz = 9 000,00 €
+- **THEN** o balanço é 121 348,79 €, igual ao da folha
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-213; requirementId=FR-19 -->
+- **WHEN** faturação 219 743,19 €, gorjetas 23 462,04 €, faturas 36 676,47 € e fornecedores em dinheiro 22 891,04 €
+- **THEN** faturação c/ IVA s/ gorjetas = 196 281,15 €, food cost = 59 567,51 € (30,35%), máximo = 54 958,72 € e diferença = 4 608,79 €
+
+#### Scenario: Crescimento sobre o ano anterior
+<!-- yourlab: id=TC-214; requirementId=FR-19 -->
+- **WHEN** julho 2026 = 219 743,19 € e julho 2025 = 164 716,03 €
+- **THEN** o crescimento é 33,41% (não 25,04% como na folha)
+
+#### Scenario: Balanço sem pessoal
+<!-- yourlab: id=TC-215; requirementId=FR-19 -->
+- **WHEN** a folha e a segurança social estão a zero, outras = 1 148,53 €, extras = 857,32 €, chamadores = 4 359,00 € e água/gás/luz = 9 000,00 €
+- **THEN** o balanço é 121 348,79 €, igual ao da folha
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-213; requirementId=FR-19 -->
+- **WHEN** faturação 219 743,19 €, gorjetas 23 462,04 €, faturas 36 676,47 € e fornecedores em dinheiro 22 891,04 €
+- **THEN** faturação c/ IVA s/ gorjetas = 196 281,15 €, food cost = 59 567,51 € (30,35%), máximo = 54 958,72 € e diferença = 4 608,79 €
+
+#### Scenario: Crescimento sobre o ano anterior
+<!-- yourlab: id=TC-214; requirementId=FR-19 -->
+- **WHEN** julho 2026 = 219 743,19 € e julho 2025 = 164 716,03 €
+- **THEN** o crescimento é 33,41% (não 25,04% como na folha)
+
+#### Scenario: Balanço sem pessoal
+<!-- yourlab: id=TC-215; requirementId=FR-19 -->
+- **WHEN** a folha e a segurança social estão a zero, outras = 1 148,53 €, extras = 857,32 €, chamadores = 4 359,00 € e água/gás/luz = 9 000,00 €
+- **THEN** o balanço é 121 348,79 €, igual ao da folha
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-213; requirementId=FR-19 -->
+- **WHEN** faturação 219 743,19 €, gorjetas 23 462,04 €, faturas 36 676,47 € e fornecedores em dinheiro 22 891,04 €
+- **THEN** faturação c/ IVA s/ gorjetas = 196 281,15 €, food cost = 59 567,51 € (30,35%), máximo = 54 958,72 € e diferença = 4 608,79 €
+
+#### Scenario: Crescimento sobre o ano anterior
+<!-- yourlab: id=TC-214; requirementId=FR-19 -->
+- **WHEN** julho 2026 = 219 743,19 € e julho 2025 = 164 716,03 €
+- **THEN** o crescimento é 33,41% (não 25,04% como na folha)
+
+#### Scenario: Balanço sem pessoal
+<!-- yourlab: id=TC-215; requirementId=FR-19 -->
+- **WHEN** a folha e a segurança social estão a zero, outras = 1 148,53 €, extras = 857,32 €, chamadores = 4 359,00 € e água/gás/luz = 9 000,00 €
+- **THEN** o balanço é 121 348,79 €, igual ao da folha
+
+#### Scenario: Julho da folha
+<!-- yourlab: id=TC-213; requirementId=FR-19 -->
+- **WHEN** faturação 219 743,19 €, gorjetas 23 462,04 €, faturas 36 676,47 € e fornecedores em dinheiro 22 891,04 €
+- **THEN** faturação c/ IVA s/ gorjetas = 196 281,15 €, food cost = 59 567,51 € (30,35%), máximo = 54 958,72 € e diferença = 4 608,79 €
+
+#### Scenario: Crescimento sobre o ano anterior
+<!-- yourlab: id=TC-214; requirementId=FR-19 -->
+- **WHEN** julho 2026 = 219 743,19 € e julho 2025 = 164 716,03 €
+- **THEN** o crescimento é 33,41% (não 25,04% como na folha)
+
+#### Scenario: Balanço sem pessoal
+<!-- yourlab: id=TC-215; requirementId=FR-19 -->
+- **WHEN** a folha e a segurança social estão a zero, outras = 1 148,53 €, extras = 857,32 €, chamadores = 4 359,00 € e água/gás/luz = 9 000,00 €
+- **THEN** o balanço é 121 348,79 €, igual ao da folha
+
+#### Scenario: Julho da folha
 <!-- yourlab: id=TC-213; requirementId=FR-19 -->
 - **WHEN** faturação 219 743,19 €, gorjetas 23 462,04 €, faturas 36 676,47 € e fornecedores em dinheiro 22 891,04 €
 - **THEN** faturação c/ IVA s/ gorjetas = 196 281,15 €, food cost = 59 567,51 € (30,35%), máximo = 54 958,72 € e diferença = 4 608,79 €
@@ -561,6 +961,46 @@ As férias e as notas SHALL ser escritas à mão e mantidas ao gerar de novo.
 - **THEN** tem 17 dias ativos e o salário de julho é 504,52 €
 
 #### Scenario: Entrada a meio do mês
+<!-- yourlab: id=TC-012; requirementId=FR-13 -->
+- **WHEN** um funcionário com salário de 920,00 € entra a 15 de julho
+- **THEN** tem 17 dias ativos e o salário de julho é 504,52 €
+
+#### Scenario: Entrada a meio do mês
+<!-- yourlab: id=TC-012; requirementId=FR-13 -->
+- **WHEN** um funcionário com salário de 920,00 € entra a 15 de julho
+- **THEN** tem 17 dias ativos e o salário de julho é 504,52 €
+
+#### Scenario: Entrada a meio do mês
+<!-- yourlab: id=TC-012; requirementId=FR-13 -->
+- **WHEN** um funcionário com salário de 920,00 € entra a 15 de julho
+- **THEN** tem 17 dias ativos e o salário de julho é 504,52 €
+
+#### Scenario: Entrada a meio do mês
+<!-- yourlab: id=TC-012; requirementId=FR-13 -->
+- **WHEN** um funcionário com salário de 920,00 € entra a 15 de julho
+- **THEN** tem 17 dias ativos e o salário de julho é 504,52 €
+
+#### Scenario: Entrada a meio do mês
+<!-- yourlab: id=TC-218; requirementId=FR-13 -->
+- **WHEN** um funcionário com salário de 920,00 € entra a 15 de julho
+- **THEN** tem 17 dias ativos e o salário de julho é 504,52 €
+
+#### Scenario: Entrada a meio do mês
+<!-- yourlab: id=TC-218; requirementId=FR-13 -->
+- **WHEN** um funcionário com salário de 920,00 € entra a 15 de julho
+- **THEN** tem 17 dias ativos e o salário de julho é 504,52 €
+
+#### Scenario: Entrada a meio do mês
+<!-- yourlab: id=TC-218; requirementId=FR-13 -->
+- **WHEN** um funcionário com salário de 920,00 € entra a 15 de julho
+- **THEN** tem 17 dias ativos e o salário de julho é 504,52 €
+
+#### Scenario: Entrada a meio do mês
+<!-- yourlab: id=TC-218; requirementId=FR-13 -->
+- **WHEN** um funcionário com salário de 920,00 € entra a 15 de julho
+- **THEN** tem 17 dias ativos e o salário de julho é 504,52 €
+
+#### Scenario: Entrada a meio do mês
 <!-- yourlab: id=TC-218; requirementId=FR-13 -->
 - **WHEN** um funcionário com salário de 920,00 € entra a 15 de julho
 - **THEN** tem 17 dias ativos e o salário de julho é 504,52 €
@@ -627,6 +1067,46 @@ Criar contas SHALL exigir um administrador autenticado. O registo público SHALL
 
 #### Scenario: Registo anónimo
 <!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+- **WHEN** alguém sem sessão chama o registo com um perfil e casas
+- **THEN** o sistema recusa com 401 ou 403 e não cria a conta
+
+#### Scenario: Registo anónimo
+<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+- **WHEN** alguém sem sessão chama o registo com um perfil e casas
+- **THEN** o sistema recusa com 401 ou 403 e não cria a conta
+
+#### Scenario: Registo anónimo
+<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+- **WHEN** alguém sem sessão chama o registo com um perfil e casas
+- **THEN** o sistema recusa com 401 ou 403 e não cria a conta
+
+#### Scenario: Registo anónimo
+<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+- **WHEN** alguém sem sessão chama o registo com um perfil e casas
+- **THEN** o sistema recusa com 401 ou 403 e não cria a conta
+
+#### Scenario: Registo anónimo
+<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+- **WHEN** alguém sem sessão chama o registo com um perfil e casas
+- **THEN** o sistema recusa com 401 ou 403 e não cria a conta
+
+#### Scenario: Registo anónimo
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
+- **WHEN** alguém sem sessão chama o registo com um perfil e casas
+- **THEN** o sistema recusa com 401 ou 403 e não cria a conta
+
+#### Scenario: Registo anónimo
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
+- **WHEN** alguém sem sessão chama o registo com um perfil e casas
+- **THEN** o sistema recusa com 401 ou 403 e não cria a conta
+
+#### Scenario: Registo anónimo
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
+- **WHEN** alguém sem sessão chama o registo com um perfil e casas
+- **THEN** o sistema recusa com 401 ou 403 e não cria a conta
+
+#### Scenario: Registo anónimo
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
