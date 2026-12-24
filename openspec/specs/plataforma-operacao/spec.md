@@ -13,322 +13,322 @@ Por definir.
 Criar contas SHALL exigir um administrador autenticado. O registo público SHALL deixar de existir.
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
 #### Scenario: Registo anónimo
-<!-- yourlab: id=TC-013; requirementId=RNF-05 -->
+<!-- yourlab: id=TC-219; requirementId=RNF-05 -->
 - **WHEN** alguém sem sessão chama o registo com um perfil e casas
 - **THEN** o sistema recusa com 401 ou 403 e não cria a conta
 
