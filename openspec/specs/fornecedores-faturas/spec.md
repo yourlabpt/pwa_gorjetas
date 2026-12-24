@@ -28,642 +28,642 @@ Só administradores SHALL ver e alterar o IBAN completo. Os outros perfis veem-n
 Cada fatura SHALL ter casa, fornecedor, número, data, tipo (FATURA ou NOTA_CREDITO), categoria e valor positivo com IVA. As notas de crédito SHALL descontar no total.
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
 #### Scenario: Aviludo em julho
-<!-- yourlab: id=TC-007; requirementId=FR-10 -->
+<!-- yourlab: id=TC-019; requirementId=FR-10 -->
 - **WHEN** a Aviludo tem faturas de 2 627,31 € e uma nota de crédito de 570,11 €
 - **THEN** o total da Aviludo no mês é 2 057,20 €
 
 #### Scenario: Total de julho da folha
-<!-- yourlab: id=TC-008; requirementId=FR-10 -->
+<!-- yourlab: id=TC-020; requirementId=FR-10 -->
 - **WHEN** estão registadas as 79 faturas e notas de crédito de julho
 - **THEN** o total do mês é 36 676,47 €
 
