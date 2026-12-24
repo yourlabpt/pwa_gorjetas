@@ -98,6 +98,166 @@ Numa casa com a regra nova ativa, o sistema SHALL calcular o cash do dia como fa
 - **THEN** o cash guardado é 970,34 €
 
 #### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-004; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-005; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-004; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-005; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-004; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-005; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-004; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-005; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-004; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-005; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-004; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-005; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-004; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-005; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-004; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-005; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-016; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-017; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-016; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-017; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-016; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-017; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-016; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-017; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-016; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-017; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-016; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-017; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-016; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-017; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
+<!-- yourlab: id=TC-016; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
+- **THEN** o cash guardado é 949,91 €
+
+#### Scenario: Dia 1 de julho da folha
+<!-- yourlab: id=TC-017; requirementId=FR-01 -->
+- **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas 1 179,71 €
+- **THEN** o cash guardado é 970,34 €
+
+#### Scenario: Dia 2 de julho da folha
 <!-- yourlab: id=TC-016; requirementId=FR-01 -->
 - **WHEN** a faturação total é 7 088,49 €, o multibanco 4 938,44 € e as despesas em dinheiro 1 200,14 €
 - **THEN** o cash guardado é 949,91 €
@@ -219,6 +379,86 @@ Um fecho com `regra_calculo` nulo SHALL manter o valor guardado e SHALL NOT ser 
 
 #### Scenario: Reabrir um dia de março
 <!-- yourlab: id=TC-006; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-006; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-006; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-006; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-006; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-006; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-006; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-006; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-006; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-018; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-018; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-018; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-018; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-018; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-018; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-018; requirementId=FR-02 -->
+- **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
+- **THEN** o cash de 10 de março fica igual ao que estava guardado
+
+#### Scenario: Reabrir um dia de março
+<!-- yourlab: id=TC-018; requirementId=FR-02 -->
 - **WHEN** a casa liga a regra nova em 1 de julho e alguém abre e guarda o fecho de 10 de março
 - **THEN** o cash de 10 de março fica igual ao que estava guardado
 
